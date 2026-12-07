@@ -26,6 +26,12 @@ classifiers = [
 pytest-blackbox-memento-ci = "pytest_blackbox_memento_ci.cli:main"
 pytest-blackbox-memento-ci-mcp = "pytest_blackbox_memento_ci.mcp_server:main"
 
+[project.urls]
+Homepage = "https://skupriienko.github.io/"
+Repository = "https://github.com/skupriienko/pytest-blackbox-memento-ci"
+Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
+Issues = "https://github.com/skupriienko/pytest-blackbox-memento-ci/issues"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
