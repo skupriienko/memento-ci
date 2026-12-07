@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytest-blackbox-memento-ci"
+version = "0.1.0"
+description = "Zero-dependency CI resilience & testing toolkit: crash flight-recorder causal log slicer, Markdown doc-tester, stoic pre-mortem failure-mode injector, and adversarial boundary input synthesizer."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = []
+authors = [
+    { name = "Serhii Kupriienko" }
+]
+keywords = ["pytest", "blackbox", "doctest", "premortem", "fuzzing", "ci", "mcp"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+pytest-blackbox-memento-ci = "pytest_blackbox_memento_ci.cli:main"
+pytest-blackbox-memento-ci-mcp = "pytest_blackbox_memento_ci.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true

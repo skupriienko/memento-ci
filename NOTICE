@@ -1,0 +1,9 @@
+pytest-blackbox-memento-ci
+Copyright 2026 Serhii Kupriienko
+
+This product includes software developed for deterministic CI flight-recorder slicing,
+Markdown CLI/code contract verification, stoic pre-mortem failure-mode auditing,
+and adversarial boundary input synthesis.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE) for the open-source core,
+with optional Commercial License terms (see LICENSE-COMMERCIAL.md) for enterprise deployments.
