@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for pytest-blackbox-memento-ci."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for memento-ci."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from .lupus import SUPPORTED_TYPES, synthesize_boundary_inputs
 from .memento import run_premortem_audit
 
 MCP_PROTOCOL_VERSION = "2026-07-28"
-SERVER_NAME = "pytest-blackbox-memento-ci-mcp"
+SERVER_NAME = "memento-ci-mcp"
 SERVER_VERSION = __version__
 MAX_PAYLOAD_BYTES = 4 * 1024 * 1024  # 4 MiB payload guard
 

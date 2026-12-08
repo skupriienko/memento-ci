@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from pytest_blackbox_memento_ci.cli import main as cli_main
-from pytest_blackbox_memento_ci.mcp_server import (
+from memento_ci.cli import main as cli_main
+from memento_ci.mcp_server import (
     MCP_PROTOCOL_VERSION,
     TOOLS,
     serve_stdio,
@@ -52,7 +52,7 @@ def test_integration_cli_file_workflows(tmp_path: Path) -> None:
 
     md_path = tmp_path / "README.md"
     md_path.write_text(
-        "```bash\npytest-blackbox-memento-ci selftest --json\n```\n",
+        "```bash\nmemento-ci selftest --json\n```\n",
         encoding="utf-8",
     )
     assert (
@@ -61,7 +61,7 @@ def test_integration_cli_file_workflows(tmp_path: Path) -> None:
                 "verify-docs",
                 str(md_path),
                 "--cli-name",
-                "pytest-blackbox-memento-ci",
+                "memento-ci",
                 "--commands",
                 "selftest,version",
                 "--json",

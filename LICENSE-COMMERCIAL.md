@@ -1,6 +1,6 @@
 # Commercial License & Community Grant (`LICENSE-COMMERCIAL.md`)
 
-**Copyright (c) 2026 Serhii Kupriienko (`pytest-blackbox-memento-ci`). All rights reserved.**
+**Copyright (c) 2026 Serhii Kupriienko (`memento-ci`). All rights reserved.**
 
 This repository operates under an **Open-Core Dual-Contour Model** combining an open-source core (**`Apache-2.0`**, [`LICENSE`](LICENSE)) with a commercial **Enterprise CI Resilience License** for organizations with >= 200 employees or managed multi-cluster CI/CD chaos control planes.
 

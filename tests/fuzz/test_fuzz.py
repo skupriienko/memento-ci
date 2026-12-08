@@ -5,13 +5,13 @@ from __future__ import annotations
 import json
 import random
 
-from pytest_blackbox_memento_ci import (
+from memento_ci import (
     SUPPORTED_TYPES,
     fuzz_callable,
     synthesize_boundary_inputs,
     verify_markdown_contracts,
 )
-from pytest_blackbox_memento_ci.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
+from memento_ci.mcp_server import MAX_PAYLOAD_BYTES, handle_raw_line
 
 
 def test_fuzz_lupus_target_classification() -> None:

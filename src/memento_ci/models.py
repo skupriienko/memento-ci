@@ -1,4 +1,4 @@
-"""Typed data models for pytest-blackbox-memento-ci."""
+"""Typed data models for memento-ci."""
 
 from __future__ import annotations
 

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from pytest_blackbox_memento_ci import (
+from memento_ci import (
     FlightRecorder,
     run_premortem_audit,
     slice_causal_window,

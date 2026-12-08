@@ -1,4 +1,4 @@
-"""pytest-blackbox-memento-ci public API."""
+"""memento-ci public API."""
 
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from .models import (
     PremortemReport,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "__version__",

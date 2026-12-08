@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import random
 
-from pytest_blackbox_memento_ci import (
+from memento_ci import (
     SUPPORTED_TYPES,
     reduce_repro_sequence,
     run_premortem_audit,

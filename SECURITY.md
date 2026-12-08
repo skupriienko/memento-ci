@@ -8,7 +8,7 @@
 
 ## Reporting a Vulnerability
 
-Please report security vulnerabilities privately via [GitHub Security Advisories](https://github.com/skupriienko/pytest-blackbox-memento-ci/security/advisories/new).
+Please report security vulnerabilities privately via [GitHub Security Advisories](https://github.com/skupriienko/memento-ci/security/advisories/new).
 
 Do **not** open a public GitHub issue for security vulnerabilities.
 

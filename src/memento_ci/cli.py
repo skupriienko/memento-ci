@@ -1,4 +1,4 @@
-"""CLI entrypoint for pytest-blackbox-memento-ci."""
+"""CLI entrypoint for memento-ci."""
 
 from __future__ import annotations
 
@@ -81,7 +81,7 @@ def _run_selftest() -> dict[str, Any]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="pytest-blackbox-memento-ci",
+        prog="memento-ci",
         description="CI resilience & testing toolkit: blackbox, doctester, memento, lupus.",
     )
     sub = parser.add_subparsers(dest="command", required=True)
@@ -123,7 +123,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     args = parser.parse_args(list(argv) if argv is not None else None)
 
     if args.command == "version":
-        _emit({"name": "pytest-blackbox-memento-ci", "version": __version__}, args.json)
+        _emit({"name": "memento-ci", "version": __version__}, args.json)
         return 0
 
     if args.command == "selftest":

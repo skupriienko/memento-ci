@@ -3,9 +3,9 @@ requires = ["setuptools>=68.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pytest-blackbox-memento-ci"
-version = "0.1.0"
-description = "Zero-dependency CI resilience & testing toolkit: crash flight-recorder causal log slicer, Markdown doc-tester, stoic pre-mortem failure-mode injector, and adversarial boundary input synthesizer."
+name = "memento-ci"
+version = "0.1.1"
+description = "Stop drowning in 10,000-line CI logs and stale README snippets: causal flight-recorder log slicer, Markdown doc-tester, stoic pre-mortem auditor, and boundary input synthesizer."
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.11"
@@ -23,14 +23,14 @@ classifiers = [
 ]
 
 [project.scripts]
-pytest-blackbox-memento-ci = "pytest_blackbox_memento_ci.cli:main"
-pytest-blackbox-memento-ci-mcp = "pytest_blackbox_memento_ci.mcp_server:main"
+memento-ci = "memento_ci.cli:main"
+memento-ci-mcp = "memento_ci.mcp_server:main"
 
 [project.urls]
 Homepage = "https://skupriienko.github.io/"
-Repository = "https://github.com/skupriienko/pytest-blackbox-memento-ci"
+Repository = "https://github.com/skupriienko/memento-ci"
 Interactive_Lab = "https://skupriienko.github.io/#ai-lab"
-Issues = "https://github.com/skupriienko/pytest-blackbox-memento-ci/issues"
+Issues = "https://github.com/skupriienko/memento-ci/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
