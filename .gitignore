@@ -16,3 +16,8 @@ target/
 rust/target/
 *.so
 .env
+
+*$py.class
+.mutmut-cache
+mutants/
+venv/
