@@ -155,9 +155,7 @@ def _dispatch_tool(name: str, arguments: dict[str, Any]) -> dict[str, Any]:
         if cli_name is not None and not isinstance(cli_name, str):
             return _tool_text_response({"error": "'cli_name' must be string"}, is_error=True)
         if not isinstance(allowed, list):
-            return _tool_text_response(
-                {"error": "'allowed_commands' must be array"}, is_error=True
-            )
+            return _tool_text_response({"error": "'allowed_commands' must be array"}, is_error=True)
         report = verify_markdown_contracts(
             md,
             cli_name=cli_name,
@@ -193,9 +191,7 @@ def _dispatch_tool(name: str, arguments: dict[str, Any]) -> dict[str, Any]:
             )
         except ValueError as exc:
             return _tool_text_response({"error": str(exc)}, is_error=True)
-        return _tool_text_response(
-            {"target_type": t_type, "cases": [c.to_dict() for c in cases]}
-        )
+        return _tool_text_response({"target_type": t_type, "cases": [c.to_dict() for c in cases]})
 
     raise KeyError(name)
 

@@ -48,7 +48,7 @@ def _run_selftest() -> dict[str, Any]:
         ["a", "bad1", "b", "bad2"],
         lambda s: "bad1" in s and "bad2" in s,
     )
-    doc_rep = verify_markdown_contracts("```json\n{\"ok\": true}\n```\n")
+    doc_rep = verify_markdown_contracts('```json\n{"ok": true}\n```\n')
     pm_rep = run_premortem_audit(
         {
             "network_timeout_sec": 30,

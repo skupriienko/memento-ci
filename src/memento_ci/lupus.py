@@ -23,8 +23,7 @@ def synthesize_boundary_inputs(
     norm = target_type.strip().lower()
     if norm not in SUPPORTED_TYPES:
         raise ValueError(
-            f"Unsupported target_type '{target_type}'. "
-            f"Expected one of: {sorted(SUPPORTED_TYPES)}"
+            f"Unsupported target_type '{target_type}'. Expected one of: {sorted(SUPPORTED_TYPES)}"
         )
 
     rng = random.Random(seed)
